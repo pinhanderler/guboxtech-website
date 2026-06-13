@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gubox Tech — Technology & Innovation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo">
+        <svg class="logo-cube" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="30,4 56,18 56,42 30,56 4,42 4,18" stroke="#3ecf4a" stroke-width="3" fill="none" stroke-linejoin="round"/>
+          <line x1="30" y1="4" x2="30" y2="31" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+          <line x1="4" y1="18" x2="30" y2="31" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+          <line x1="56" y1="18" x2="30" y2="31" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="logo-text-wrap">
+          <span class="logo-name">gubox</span>
+          <span class="logo-sub">tech</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#manufacturing" data-i18n="nav.manufacturing">Manufacturing</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#research" data-i18n="nav.research">R&D</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <!-- THEME TOGGLE -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+          </svg>
+        </button>
+
+        <!-- LANGUAGE SELECTOR -->
+        <div class="lang-selector" id="langSelector">
+          <button class="lang-btn" id="langBtn">
+            <span class="lang-flag" id="currentFlag">🇺🇸</span>
+            <span class="lang-code" id="currentLang">EN</span>
+            <svg viewBox="0 0 16 16" fill="currentColor" width="12" height="12"><path d="M8 10.5l-4-4h8l-4 4z"/></svg>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <button class="lang-option active" data-lang="en" data-flag="🇺🇸">🇺🇸 English</button>
+            <button class="lang-option" data-lang="de" data-flag="🇩🇪">🇩🇪 Deutsch</button>
+            <button class="lang-option" data-lang="nl" data-flag="🇳🇱">🇳🇱 Nederlands</button>
+            <button class="lang-option" data-lang="tr" data-flag="🇹🇷">🇹🇷 Türkçe</button>
+            <button class="lang-option" data-lang="es" data-flag="🇪🇸">🇪🇸 Español</button>
+            <button class="lang-option" data-lang="fr" data-flag="🇫🇷">🇫🇷 Français</button>
+          </div>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span data-i18n="hero.badge">Technology · Manufacturing · Education · R&D</span>
+      </div>
+      <h1 class="hero-title">
+        <span data-i18n="hero.title1">Building the</span><br/>
+        <span class="gradient-text" data-i18n="hero.title2">Future Together</span>
+      </h1>
+      <p class="hero-desc" data-i18n="hero.desc">
+        At Gubox Tech, we deliver software & manufacturing solutions to companies, provide technology education to students, and research and develop tomorrow's products.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary" data-i18n="hero.cta1">Explore Services</a>
+        <a href="#contact" class="btn-ghost" data-i18n="hero.cta2">Work With Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="120">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label" data-i18n="hero.stat1">Completed Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="500">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label" data-i18n="hero.stat2">Students Trained</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="40">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label" data-i18n="hero.stat3">Corporate Partners</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="tech-card-stack">
+        <div class="tech-card tc-1"><div class="tc-icon">⚙️</div><span>Manufacturing</span></div>
+        <div class="tech-card tc-2"><div class="tc-icon">💻</div><span>Software Dev</span></div>
+        <div class="tech-card tc-3"><div class="tc-icon">🎓</div><span>Education</span></div>
+        <div class="tech-card tc-4"><div class="tc-icon">🔬</div><span>R&D</span></div>
+        <div class="central-orb">
+          <svg viewBox="0 0 80 80" fill="none" width="56" height="56">
+            <polygon points="40,6 72,22 72,58 40,74 8,58 8,22" stroke="#3ecf4a" stroke-width="3" fill="none" stroke-linejoin="round"/>
+            <line x1="40" y1="6" x2="40" y2="41" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+            <line x1="8" y1="22" x2="40" y2="41" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+            <line x1="72" y1="22" x2="40" y2="41" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span data-i18n="hero.scroll">Scroll</span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="services.tag">Our Services</span>
+        <h2 class="section-title" data-i18n="services.title">360° Technology Solutions</h2>
+        <p class="section-sub" data-i18n="services.sub">From manufacturing to software, from education to research — a complete technology ecosystem under one roof.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-index="1">
+          <div class="sc-glow"></div>
+          <div class="sc-number">01</div>
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="14" width="36" height="28" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M16 14V10a8 8 0 0116 0v4" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="28" r="4" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3 data-i18n="services.s1.title">Corporate Manufacturing</h3>
+          <p data-i18n="services.s1.desc">Custom hardware & product manufacturing for companies and brands. Full support from prototype to mass production.</p>
+          <a href="#manufacturing" class="sc-link"><span data-i18n="services.details">Details</span> <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"/></svg></a>
+        </div>
+        <div class="service-card" data-index="2">
+          <div class="sc-glow"></div>
+          <div class="sc-number">02</div>
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="6" stroke="currentColor" stroke-width="2.5"/><path d="M16 20l6 6-6 6M26 32h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 data-i18n="services.s2.title">Software Development</h3>
+          <p data-i18n="services.s2.desc">Web, mobile and embedded systems. Scalable software solutions with modern stack.</p>
+          <a href="#research" class="sc-link"><span data-i18n="services.details">Details</span> <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"/></svg></a>
+        </div>
+        <div class="service-card featured" data-index="3">
+          <div class="sc-glow featured-glow"></div>
+          <div class="sc-number">03</div>
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8l4 8 9 1.3-6.5 6.3 1.5 9L24 28l-8 4.6 1.5-9L11 17.3l9-1.3L24 8z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M8 38h32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 data-i18n="services.s3.title">Technology Education</h3>
+          <p data-i18n="services.s3.desc">Software, hardware, robotics and AI training for students. For the engineers of tomorrow.</p>
+          <a href="#education" class="sc-link"><span data-i18n="services.details">Details</span> <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"/></svg></a>
+          <div class="featured-badge" data-i18n="services.featured">Featured</div>
+        </div>
+        <div class="service-card" data-index="4">
+          <div class="sc-glow"></div>
+          <div class="sc-number">04</div>
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2.5"/><path d="M24 10v4M24 34v4M10 24h4M34 24h4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3 data-i18n="services.s4.title">Research & Development</h3>
+          <p data-i18n="services.s4.desc">Innovative product development processes, academic collaborations and advanced technology research.</p>
+          <a href="#research" class="sc-link"><span data-i18n="services.details">Details</span> <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANUFACTURING -->
+  <section id="manufacturing" class="alt-section">
+    <div class="container">
+      <div class="two-col">
+        <div class="col-visual">
+          <div class="manufacturing-visual">
+            <div class="mfg-ring mfg-r1"></div>
+            <div class="mfg-ring mfg-r2"></div>
+            <div class="mfg-ring mfg-r3"></div>
+            <div class="mfg-center">
+              <svg viewBox="0 0 80 80" fill="none" width="48" height="48">
+                <polygon points="40,6 72,22 72,58 40,74 8,58 8,22" stroke="#3ecf4a" stroke-width="3" fill="none" stroke-linejoin="round"/>
+                <line x1="40" y1="6" x2="40" y2="41" stroke="#3ecf4a" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="8" y1="22" x2="40" y2="41" stroke="#3ecf4a" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="72" y1="22" x2="40" y2="41" stroke="#3ecf4a" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="mfg-stat s1"><strong>PCB</strong><span data-i18n="mfg.pcb">Production</span></div>
+            <div class="mfg-stat s2"><strong>CNC</strong><span data-i18n="mfg.cnc">Machining</span></div>
+            <div class="mfg-stat s3"><strong>3D</strong><span data-i18n="mfg.3d">Printing</span></div>
+            <div class="mfg-stat s4"><strong>SMT</strong><span data-i18n="mfg.smt">Assembly</span></div>
+          </div>
+        </div>
+        <div class="col-text">
+          <span class="section-tag" data-i18n="mfg.tag">Manufacturing</span>
+          <h2 class="section-title-sm"><span data-i18n="mfg.title1">From Idea to Product</span><br/><span class="gradient-text" data-i18n="mfg.title2">Full Support</span></h2>
+          <p class="col-desc" data-i18n="mfg.desc">We provide manufacturing solutions tailored to your company's needs. We manage hardware prototyping, electronic boards, mechanical design and mass production processes.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="fi-icon">⚡</div>
+              <div><strong data-i18n="mfg.f1.title">Rapid Prototyping</strong><p data-i18n="mfg.f1.desc">Working prototype within 48 hours</p></div>
+            </div>
+            <div class="feature-item">
+              <div class="fi-icon">🔧</div>
+              <div><strong data-i18n="mfg.f2.title">Custom Design</strong><p data-i18n="mfg.f2.desc">Product engineering tailored to your brand</p></div>
+            </div>
+            <div class="feature-item">
+              <div class="fi-icon">📦</div>
+              <div><strong data-i18n="mfg.f3.title">Mass Production</strong><p data-i18n="mfg.f3.desc">Quality-controlled large-scale production</p></div>
+            </div>
+            <div class="feature-item">
+              <div class="fi-icon">🛡️</div>
+              <div><strong data-i18n="mfg.f4.title">Quality Assurance</strong><p data-i18n="mfg.f4.desc">ISO standard testing & certification</p></div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary" data-i18n="mfg.cta">Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="edu.tag">Education</span>
+        <h2 class="section-title"><span data-i18n="edu.title1">For Tomorrow's Engineers</span><br/><span class="gradient-text" data-i18n="edu.title2">Comprehensive Program</span></h2>
+        <p class="section-sub" data-i18n="edu.sub">We equip students with technology skills through real-world projects.</p>
+      </div>
+      <div class="edu-tracks">
+        <div class="edu-track">
+          <div class="et-header"><div class="et-num">01</div><div class="et-icon">💻</div></div>
+          <h3 data-i18n="edu.t1.title">Software Development</h3>
+          <p data-i18n="edu.t1.desc">From zero to professional with Python, JavaScript, embedded C and modern frameworks.</p>
+          <div class="et-tags"><span>Python</span><span>Web</span><span>Mobile</span></div>
+        </div>
+        <div class="edu-track active">
+          <div class="et-header"><div class="et-num">02</div><div class="et-icon">🤖</div></div>
+          <h3 data-i18n="edu.t2.title">Robotics & Automation</h3>
+          <p data-i18n="edu.t2.desc">Robot design, programming and competition prep with Arduino, Raspberry Pi and ROS.</p>
+          <div class="et-tags"><span>Arduino</span><span>ROS</span><span>IoT</span></div>
+        </div>
+        <div class="edu-track">
+          <div class="et-header"><div class="et-num">03</div><div class="et-icon">🧠</div></div>
+          <h3 data-i18n="edu.t3.title">AI & Data Science</h3>
+          <p data-i18n="edu.t3.desc">Machine learning fundamentals, data analysis and real project applications.</p>
+          <div class="et-tags"><span>ML</span><span>TensorFlow</span><span>Data</span></div>
+        </div>
+        <div class="edu-track">
+          <div class="et-header"><div class="et-num">04</div><div class="et-icon">🔌</div></div>
+          <h3 data-i18n="edu.t4.title">Electronics & Hardware</h3>
+          <p data-i18n="edu.t4.desc">Fundamentals of circuit design, PCB layout and embedded system programming.</p>
+          <div class="et-tags"><span>PCB</span><span>KiCad</span><span>Embedded</span></div>
+        </div>
+      </div>
+      <div class="edu-cta-box">
+        <div>
+          <h3 data-i18n="edu.cta.title">Join the Education Program</h3>
+          <p data-i18n="edu.cta.sub">We create custom curricula for students and institutions.</p>
+        </div>
+        <a href="#contact" class="btn-primary" data-i18n="edu.cta.btn">Apply Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- R&D -->
+  <section id="research" class="alt-section">
+    <div class="container">
+      <div class="two-col reverse">
+        <div class="col-text">
+          <span class="section-tag" data-i18n="rnd.tag">Research & Development</span>
+          <h2 class="section-title-sm"><span data-i18n="rnd.title1">We Are at the</span><br/><span class="gradient-text" data-i18n="rnd.title2">Center of Innovation</span></h2>
+          <p class="col-desc" data-i18n="rnd.desc">We develop the technologies of tomorrow in collaboration with academic institutions and industry. Our R&D processes push your products ahead of the competition.</p>
+          <div class="rnd-items">
+            <div class="rnd-item"><div class="rnd-line"></div><div><h4 data-i18n="rnd.r1.title">Product Development</h4><p data-i18n="rnd.r1.desc">Full cycle from concept to market launch</p></div></div>
+            <div class="rnd-item"><div class="rnd-line"></div><div><h4 data-i18n="rnd.r2.title">Academic Partnerships</h4><p data-i18n="rnd.r2.desc">Joint projects with universities and research centers</p></div></div>
+            <div class="rnd-item"><div class="rnd-line"></div><div><h4 data-i18n="rnd.r3.title">IP Management</h4><p data-i18n="rnd.r3.desc">We protect your intellectual property rights</p></div></div>
+            <div class="rnd-item"><div class="rnd-line"></div><div><h4 data-i18n="rnd.r4.title">Technology Transfer</h4><p data-i18n="rnd.r4.desc">Converting research results into commercial products</p></div></div>
+          </div>
+        </div>
+        <div class="col-visual">
+          <div class="rnd-visual">
+            <div class="rnd-node rn-center"><span data-i18n="rnd.center">R&D</span></div>
+            <div class="rnd-node rn-1"><span>AI</span></div>
+            <div class="rnd-node rn-2"><span>IoT</span></div>
+            <div class="rnd-node rn-3"><span data-i18n="rnd.robotics">Robotics</span></div>
+            <div class="rnd-node rn-4"><span data-i18n="rnd.energy">Energy</span></div>
+            <div class="rnd-node rn-5"><span data-i18n="rnd.software">Software</span></div>
+            <svg class="rnd-lines" viewBox="0 0 400 400">
+              <line x1="200" y1="200" x2="200" y2="60" stroke="url(#rl)" stroke-width="1.5" opacity="0.5"/>
+              <line x1="200" y1="200" x2="330" y2="130" stroke="url(#rl)" stroke-width="1.5" opacity="0.5"/>
+              <line x1="200" y1="200" x2="310" y2="290" stroke="url(#rl)" stroke-width="1.5" opacity="0.5"/>
+              <line x1="200" y1="200" x2="90" y2="290" stroke="url(#rl)" stroke-width="1.5" opacity="0.5"/>
+              <line x1="200" y1="200" x2="70" y2="130" stroke="url(#rl)" stroke-width="1.5" opacity="0.5"/>
+              <defs><linearGradient id="rl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3ecf4a"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section id="stack">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="stack.tag">Technologies</span>
+        <h2 class="section-title"><span data-i18n="stack.title">Our </span><span class="gradient-text" data-i18n="stack.title2">Tech Stack</span></h2>
+      </div>
+      <div class="stack-scroll">
+        <div class="stack-track">
+          <div class="stack-item">Python</div><div class="stack-item">React</div><div class="stack-item">Node.js</div>
+          <div class="stack-item">Arduino</div><div class="stack-item">ROS</div><div class="stack-item">KiCad</div>
+          <div class="stack-item">TensorFlow</div><div class="stack-item">Raspberry Pi</div><div class="stack-item">SolidWorks</div>
+          <div class="stack-item">Flutter</div><div class="stack-item">AWS</div><div class="stack-item">Docker</div>
+          <div class="stack-item">Python</div><div class="stack-item">React</div><div class="stack-item">Node.js</div>
+          <div class="stack-item">Arduino</div><div class="stack-item">ROS</div><div class="stack-item">KiCad</div>
+          <div class="stack-item">TensorFlow</div><div class="stack-item">Raspberry Pi</div><div class="stack-item">SolidWorks</div>
+          <div class="stack-item">Flutter</div><div class="stack-item">AWS</div><div class="stack-item">Docker</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-tag" data-i18n="about.tag">About Us</span>
+          <h2 class="section-title-sm"><span data-i18n="about.title1">Making a Difference</span><br/><span class="gradient-text" data-i18n="about.title2">Through Technology</span></h2>
+          <p data-i18n="about.p1">Gubox Tech is an innovative technology company that thinks software and hardware together, operating across a wide spectrum from manufacturing to education.</p>
+          <p data-i18n="about.p2">We produce custom solutions for corporate companies, support students in developing their technology skills, and design and develop tomorrow's products today.</p>
+          <p class="insta-note">📸 Instagram: <a href="https://instagram.com/guboxtech" target="_blank" class="insta-link">@guboxtech</a></p>
+          <div class="values-grid">
+            <div class="value-item"><span>🎯</span><strong data-i18n="about.v1">Focused</strong></div>
+            <div class="value-item"><span>⚡</span><strong data-i18n="about.v2">Fast</strong></div>
+            <div class="value-item"><span>🔍</span><strong data-i18n="about.v3">Curious</strong></div>
+            <div class="value-item"><span>🤝</span><strong data-i18n="about.v4">Reliable</strong></div>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-card"><div class="ac-icon">🏢</div><div><h4 data-i18n="about.c1.title">B2B Solutions</h4><p data-i18n="about.c1.desc">Custom engineering and software projects for corporate clients</p></div></div>
+          <div class="about-card"><div class="ac-icon">📚</div><div><h4 data-i18n="about.c2.title">Education Center</h4><p data-i18n="about.c2.desc">Technology education programs from K12 to university</p></div></div>
+          <div class="about-card"><div class="ac-icon">🔬</div><div><h4 data-i18n="about.c3.title">Research Lab</h4><p data-i18n="about.c3.desc">Innovative product development and prototyping center</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt-section">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <span class="section-tag" data-i18n="contact.tag">Contact</span>
+          <h2 class="section-title-sm"><span data-i18n="contact.title1">Let's Talk</span><br/><span class="gradient-text" data-i18n="contact.title2">About Your Project</span></h2>
+          <p data-i18n="contact.sub">Want to collaborate on manufacturing, software, education or R&D? Our team is here for you.</p>
+          <div class="contact-details">
+            <div class="cd-item"><div class="cd-icon">📧</div><div><span data-i18n="contact.email">Email</span><strong>info@guboxtech.com</strong></div></div>
+            <div class="cd-item"><div class="cd-icon">📸</div><div><span>Instagram</span><strong>@guboxtech</strong></div></div>
+            <div class="cd-item"><div class="cd-icon">📍</div><div><span data-i18n="contact.location">Location</span><strong>Turkey</strong></div></div>
+          </div>
+          <div class="social-links">
+            <a href="https://instagram.com/guboxtech" target="_blank" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name" data-i18n="contact.form.name">Full Name</label>
+              <input type="text" id="name" data-i18n-ph="contact.form.namePh" placeholder="Your Full Name" required />
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="contact.form.email">Email</label>
+              <input type="email" id="email" placeholder="example@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject" data-i18n="contact.form.subject">Subject</label>
+            <select id="subject">
+              <option value="" data-i18n="contact.form.select">Select a Service</option>
+              <option value="manufacturing" data-i18n="contact.form.opt1">Manufacturing & Hardware</option>
+              <option value="software" data-i18n="contact.form.opt2">Software Development</option>
+              <option value="education" data-i18n="contact.form.opt3">Education Program</option>
+              <option value="rnd" data-i18n="contact.form.opt4">Research & Development</option>
+              <option value="other" data-i18n="contact.form.opt5">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message" data-i18n="contact.form.message">Message</label>
+            <textarea id="message" rows="5" data-i18n-ph="contact.form.messagePh" placeholder="Tell us about your project or question..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">
+            <span class="btn-text" data-i18n="contact.form.send">Send Message</span>
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <span>✅</span> <span data-i18n="contact.form.success">Message received! We'll get back to you shortly.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="logo">
+            <svg class="logo-cube" viewBox="0 0 60 60" fill="none">
+              <polygon points="30,4 56,18 56,42 30,56 4,42 4,18" stroke="#3ecf4a" stroke-width="3" fill="none" stroke-linejoin="round"/>
+              <line x1="30" y1="4" x2="30" y2="31" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+              <line x1="4" y1="18" x2="30" y2="31" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+              <line x1="56" y1="18" x2="30" y2="31" stroke="#3ecf4a" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <div class="logo-text-wrap">
+              <span class="logo-name">gubox</span>
+              <span class="logo-sub">tech</span>
+            </div>
+          </a>
+          <p data-i18n="footer.desc">An innovative company offering technology, manufacturing and education under one roof.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.services">Services</h4>
+          <ul>
+            <li><a href="#manufacturing" data-i18n="footer.s1">Corporate Manufacturing</a></li>
+            <li><a href="#services" data-i18n="footer.s2">Software Development</a></li>
+            <li><a href="#education" data-i18n="footer.s3">Technology Education</a></li>
+            <li><a href="#research" data-i18n="footer.s4">R&D</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.company">Company</h4>
+          <ul>
+            <li><a href="#about" data-i18n="footer.about">About Us</a></li>
+            <li><a href="#contact" data-i18n="footer.contact">Contact</a></li>
+            <li><a href="#" data-i18n="footer.careers">Careers</a></li>
+            <li><a href="#" data-i18n="footer.blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.connect">Connect</h4>
+          <ul>
+            <li><a href="mailto:info@guboxtech.com">info@guboxtech.com</a></li>
+            <li><a href="https://instagram.com/guboxtech" target="_blank">@guboxtech</a></li>
+            <li><span data-i18n="footer.location">Turkey</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Gubox Tech. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <p data-i18n="footer.made">Made with ❤️ in Turkey</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
