@@ -1,3 +1,11 @@
+// ===== LOADER =====
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    const loader = document.getElementById('loader');
+    if (loader) loader.classList.add('hidden');
+  }, 800);
+});
+
 // ===== TRANSLATIONS =====
 const i18n = {
   en: {
